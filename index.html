@@ -30,7 +30,6 @@
       scroll-behavior: smooth;
     }
 
-    /* Custom Scrollbar */
     ::-webkit-scrollbar {
       width: 8px;
     }
@@ -47,7 +46,7 @@
 
     body {
       background-color: var(--bg-void);
-      background-image: 
+      background-image:
         linear-gradient(rgba(5, 10, 16, 0.78), rgba(5, 10, 16, 0.92)),
         url('bg-cherno.jpg');
       background-size: cover;
@@ -86,6 +85,7 @@
       align-items: center;
       justify-content: center;
       padding: 20px;
+      cursor: pointer;
       transition: opacity 0.6s ease, visibility 0.6s ease;
     }
 
@@ -113,6 +113,7 @@
       letter-spacing: 2.5px;
       color: var(--orange);
       margin-bottom: 24px;
+      text-align: center;
     }
 
     .boot-bar-wrap {
@@ -138,6 +139,14 @@
       color: var(--text-dim);
       letter-spacing: 1.5px;
       min-height: 1.2em;
+      text-align: center;
+    }
+
+    .boot-skip {
+      margin-top: 18px;
+      font-size: 0.72rem;
+      color: rgba(155, 180, 206, 0.6);
+      letter-spacing: 1px;
     }
 
     @keyframes pulseText {
@@ -569,6 +578,7 @@
       <div class="boot-bar-fill" id="boot-bar"></div>
     </div>
     <div class="boot-log" id="boot-log">INITIALIZING SYSTEM... 0%</div>
+    <div class="boot-skip">(Bấm vào màn hình để bỏ qua)</div>
   </div>
 
   <!-- TOP HUD BANNER -->
@@ -604,11 +614,11 @@
             <span>↓</span>
           </a>
           <a href="#hobby" class="nav-btn">
-            <span><span class="roman">II</span>Sở thích & Gym</span>
+            <span><span class="roman">II</span>Sở thích &amp; Gym</span>
             <span>↓</span>
           </a>
           <a href="#media" class="nav-btn">
-            <span><span class="roman">III</span>Phim, Anime & Âm nhạc</span>
+            <span><span class="roman">III</span>Phim, Anime &amp; Âm nhạc</span>
             <span>↓</span>
           </a>
           <a href="#clubs" class="nav-btn">
@@ -616,7 +626,7 @@
             <span>↓</span>
           </a>
           <a href="#university" class="nav-btn">
-            <span><span class="roman">V</span>Đại học & Video</span>
+            <span><span class="roman">V</span>Đại học &amp; Video</span>
             <span>↓</span>
           </a>
         </nav>
@@ -648,7 +658,7 @@
         </div>
         <div class="bio-item">
           <div class="bio-label">Hệ điều hành</div>
-          <div class="bio-value">Android & Windows</div>
+          <div class="bio-value">Android &amp; Windows</div>
         </div>
       </div>
     </section>
@@ -658,7 +668,7 @@
       <div class="section-header">
         <div class="section-title">
           <span class="section-badge">II</span>
-          <span>Sở thích, Gaming & Thể hình (Gym)</span>
+          <span>Sở thích, Gaming &amp; Thể hình (Gym)</span>
         </div>
         <span class="status-tag">COMBAT READY</span>
       </div>
@@ -692,8 +702,8 @@
           </div>
           <div class="media-body">
             <div class="media-category">STRENGTH TRAINING</div>
-            <h3 class="media-title">Tập Gym & Thể hình</h3>
-            <p class="media-desc">Rèn luyện thể lực: <b>Bench press mỗi bên 20kg (15 rep)</b> & <b>Leg press mỗi bên 40kg (20 rep)</b>.</p>
+            <h3 class="media-title">Tập Gym &amp; Thể hình</h3>
+            <p class="media-desc">Rèn luyện thể lực: <b>Bench press mỗi bên 20kg (15 rep)</b> &amp; <b>Leg press mỗi bên 40kg (20 rep)</b>.</p>
           </div>
         </div>
       </div>
@@ -704,7 +714,7 @@
       <div class="section-header">
         <div class="section-title">
           <span class="section-badge">III</span>
-          <span>Phim, Anime & Âm nhạc</span>
+          <span>Phim, Anime &amp; Âm nhạc</span>
         </div>
         <span class="status-tag">ARCHIVED</span>
       </div>
@@ -747,10 +757,4 @@
           <div class="media-thumb">
             <img src="thang-ngot.jpg" alt="Vũ Đinh Trọng Thắng">
           </div>
-          <div class="media-body">
-            <div class="media-category">ARTIST</div>
-            <h3 class="media-title">Thắng (Ngọt)</h3>
-            <p class="media-desc">Giọng ca và phong cách sáng tác độc đáo, mang đậm chất tự sự của tuổi trẻ.</p>
-          </div>
-        </div>
-      </div
+          <div cl
